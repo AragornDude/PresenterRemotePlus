@@ -1,3 +1,5 @@
+<img src="assets/icon/icon-source.jpg" width="96" alt="PresenterRemote+ logo" align="right">
+
 # PresenterRemote+
 
 A fast Android remote for ProPresenter, talking directly to the host — no
